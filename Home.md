@@ -1,0 +1,2 @@
+![print memory 1](blob:https://web.whatsapp.com/e9397d4e-6dcd-4ae2-ba1e-f92105e5bbec)Welcome to the AED_TrabalhoFinal_2023_1 wiki!
+![Print memory 2](blob:https://web.whatsapp.com/2909ab97-fec1-43da-80fb-b2f755542ee2)
